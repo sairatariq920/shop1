@@ -1,0 +1,10 @@
+Raw orders: 49
+Copies removed: 1
+Rejected: 4
+Clean orders: 44
+
+ order_id              reason
+     1016 date does not exist
+     1020      qty is below 1
+     1024   price is too high
+     1029      qty is missing

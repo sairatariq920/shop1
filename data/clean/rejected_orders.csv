@@ -1,0 +1,5 @@
+order_id,customer_id,category,qty,price,order_date,delivery_days,rating,reason
+1016,6,Books,5.0,500,,2,4.4,date does not exist
+1020,11,Clothing,-1.0,3200,2026-03-12,3,3.9,qty is below 1
+1024,10,Electronics,1.0,220000,2026-03-28,2,4.2,price is too high
+1029,3,Books,,700,2026-04-17,4,3.6,qty is missing
